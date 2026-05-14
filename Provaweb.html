@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alter Ego Web</title>
+
+    <link rel="stylesheet" href="Provaweb.css">
+</head>
+
+<body id="sc_ezequiel_body">
+
+    <!-- Container principal que agrupa todos os cards -->
+    <main class="sc_ezequiel_container">
+
+        <!-- Card principal do perfil -->
+        <section class="sc_ezequiel_card_perfil">
+
+            <img id="sc_ezequiel_foto" src="img/batman.jpg" alt="Foto do Batman" class="sc_ezequiel_foto">
+
+            <h1 id="sc_ezequiel_nome">Ezequiel Lucas</h1>
+
+            <p id="sc_ezequiel_idade">20 anos</p>
+
+            <button id="sc_ezequiel_btn_transformar" onclick="sc_ezequiel_transformar()">
+                Transformar!
+            </button>
+
+        </section>
+
+        <!-- Área dos cards -->
+        <section class="sc_ezequiel_cards">
+
+            <!-- Card do time/hobby -->
+            <div class="sc_ezequiel_card">
+                <h2>Time / Hobby</h2>
+
+                <p id="sc_ezequiel_hobby">
+                    Corinthians e academia
+                </p>
+            </div>
+
+            <!-- Card de comidas -->
+            <div class="sc_ezequiel_card">
+                <h2>Comida Favorita</h2>
+
+                <p id="sc_ezequiel_comida">
+                    Hambúrguer, pizza e churrasco
+                </p>
+            </div>
+
+            <!-- Card descrição -->
+            <div class="sc_ezequiel_card">
+                <h2>Sobre Mim</h2>
+
+                <p id="sc_ezequiel_descricao">
+                    Sou estudante de ADS, gosto de tecnologia,
+                    academia e concursos policiais.
+                </p>
+            </div>
+
+            <!-- Card extra 1 -->
+            <div class="sc_ezequiel_card">
+                <h2 id="sc_ezequiel_extra1_titulo">
+                    Objetivo
+                </h2>
+
+                <p id="sc_ezequiel_extra1">
+                    Me tornar policial militar.
+                </p>
+            </div>
+
+            <!-- Card extra 2 -->
+            <div class="sc_ezequiel_card">
+                <h2 id="sc_ezequiel_extra2_titulo">
+                    Filme Favorito
+                </h2>
+
+                <p id="sc_ezequiel_extra2">
+                    Batman: O Cavaleiro das Trevas
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

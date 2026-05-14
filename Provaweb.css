@@ -1,0 +1,103 @@
+/* Remove espaçamentos padrão da página */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estiliza o fundo principal da página */
+#sc_ezequiel_body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    color: yellow;
+    min-height: 100vh;
+    padding: 20px;
+    transition: 0.5s;
+}
+
+/* Classe que muda o visual quando vira herói */
+.sc_ezequiel_heroi{
+    background: #4b0000 !important;
+}
+
+/* Container principal usando Flexbox */
+.sc_ezequiel_container{
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+/* Card principal do perfil */
+.sc_ezequiel_card_perfil{
+    background: #1f2a36;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+}
+
+/* Estilo da imagem do perfil */
+.sc_ezequiel_foto{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Área que contém todos os cards */
+.sc_ezequiel_cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    flex: 1;
+}
+
+/* Estilização padrão dos cards */
+.sc_ezequiel_card{
+    background: #1f2a36;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Título dos cards */
+.sc_ezequiel_card h2{
+    margin-bottom: 10px;
+}
+
+/* Botão responsável pela transformação */
+#sc_ezequiel_btn_transformar{
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: crimson;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse no botão */
+#sc_ezequiel_btn_transformar:hover{
+    transform: scale(1.05);
+}
+
+/* Responsividade para telas pequenas */
+@media(max-width: 768px){
+
+    /* Faz os elementos ficarem empilhados */
+    .sc_ezequiel_container{
+        flex-direction: column;
+    }
+
+    /* Faz os cards ficarem em uma coluna */
+    .sc_ezequiel_cards{
+        grid-template-columns: 1fr;
+    }
+
+    /* Ajusta largura do perfil */
+    .sc_ezequiel_card_perfil{
+        width: 100%;
+    }
+
+}
